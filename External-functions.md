@@ -72,7 +72,12 @@ The following system calls are provided to create and manage an epoll instance:
 
 - epoll_create: creates a new epoll instance and returns a file descriptor referring to that instance.
 - epoll_ctl: registers interest in particular file descriptors, adding the items to the interest list of the epoll instance.
-- epoll_wait: waits for I/O events, blocking the calling thread if no events are currently available. 
+- epoll_wait: waits for I/O events, blocking the calling thread if no events are currently available.
+
+## [fcntl](https://man7.org/linux/man-pages/man2/fcntl.2.html)
+
+### Definition
+It is used to manipulate file descriptors.
 
 - [ ]  kqueue:
 - [ ]  kevent:
