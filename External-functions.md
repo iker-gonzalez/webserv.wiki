@@ -1,5 +1,3 @@
- **@iker-gonzalez :**
-
 ## [htonl, htons, ntohl, ntohs](https://linux.die.net/man/3/htons)
 
 They are used to convert values between host and network byte order.
@@ -74,7 +72,6 @@ The following system calls are provided to create and manage an epoll instance:
 - epoll_ctl: registers interest in particular file descriptors, adding the items to the interest list of the epoll instance.
 - epoll_wait: waits for I/O events, blocking the calling thread if no events are currently available. 
 
-**@zcanales:**
 - [ ]  kqueue:
 - [ ]  kevent:
 - [ ]  socket: https://www.youtube.com/watch?v=cU_M2cOUo6w 
