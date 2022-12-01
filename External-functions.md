@@ -1,14 +1,16 @@
 ## [htonl, htons, ntohl, ntohs](https://linux.die.net/man/3/htons)
 
+### Definition
+
 They are used to convert values between host and network byte order.
 
-### host byte order =====> network byte order
+#### host byte order =====> network byte order
 
 **- htonl:** converts the <ins>unsigned integer hostlong</ins> from host byte order to network byte order.
 
 **- htons:** converts the <ins>unsigned short integer hostshort</ins> from host byte order to network byte order.
 
-### network byte order =====> host byte order
+#### network byte order =====> host byte order
 
 **- ntohl:** converts the <ins>unsigned integer netlong</ins> from network byte order to host byte order.
 
