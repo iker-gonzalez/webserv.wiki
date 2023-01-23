@@ -12,7 +12,7 @@
 
 - `Upgrade-Insecure-Requests: 1:` This header is used to indicate that the client wants to upgrade to a more secure version of a resource. A value of "1" indicates that the client is requesting the server to upgrade the request to a more secure version.
 
--`User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36:` This header is used to identify the client software and version. This user-agent string contains information such as the client's operating system, browser name and version, and other information.
+- `User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36:` This header is used to identify the client software and version. This user-agent string contains information such as the client's operating system, browser name and version, and other information.
 
 - `Sec-Fetch-User: ?1:` This header is used in a fetch API request. It indicates whether or not the request is made on behalf of a user (e.g. for navigation) or not. A value of "?1" indicates that the request is made on behalf of a user.
 
