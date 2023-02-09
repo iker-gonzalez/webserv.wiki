@@ -27,3 +27,11 @@
 - `Sec-Fetch-Site: none:` This header is used in a fetch API request. It indicates the type of site that the request is coming from. A value of "none" indicates that the request is coming from a non-web-based context.
 
 - `Sec-Fetch-Mode: navigate:` This header is used in a fetch API request. It indicates the type of request being made
+
+## Example of multi-part form request
+
+A multi-part form request is a type of HTTP request used to submit large amounts of data, such as binary files, to a server. It's used when the standard "application/x-www-form-urlencoded" encoding of a regular HTTP request body is not sufficient for the data being submitted.
+
+In a multi-part form request, the request body is divided into several parts, each of which can contain different types of data, such as text fields, binary files, or even other multi-part form data. Each part is separated by a boundary string, which is specified in the "Content-Type" header of the HTTP request.
+
+When a server receives a multi-part form request, it can parse the request body into its individual parts, process each part separately, and store the data in a suitable format, such as a file or a database.
